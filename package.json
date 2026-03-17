@@ -1,0 +1,37 @@
+{
+  "name": "vcpbridge",
+  "version": "1.0.0",
+  "description": "考研备考辅助系统中间件 - 连接 OpenMAIC 与 VCPToolBox",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "nodemon src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "echo \"No tests yet\" && exit 0",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": [
+    "kaoyan",
+    "study-assistant",
+    "memory",
+    "rag",
+    "vcp"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.5.0",
+    "axios": "^1.13.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
